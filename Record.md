@@ -21,4 +21,5 @@ In this meeting, the main objective is to get to know each other. In addition, a
 * Natalia Blanco
 ## Distribution of Documentation
 The documentation process was initiated, with tasks distributed in groups of three. Upon completing each section, a pull request will be made for review and integration.
-
+## Implementation
+During the meeting, a Kanban planner was implemented to record all tasks and structure the division of work.
