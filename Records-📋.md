@@ -22,4 +22,4 @@ In this meeting, the main objective is to get to know each other. In addition, a
 ## Distribution of Documentation
 The documentation process was initiated, with tasks distributed in groups of three. Upon completing each section, a pull request will be made for review and integration.
 ## Decisions made
-During the meeting, a Kanban planner was implemented to record all tasks and structure the division of work.([Tablero Kanban](https://github.com/orgs/Arquisoft/projects/163/views/1))
+During the meeting, a Kanban planner was implemented to record all tasks and structure the division of work.([Proyect](https://github.com/orgs/Arquisoft/projects/163/views/1))
