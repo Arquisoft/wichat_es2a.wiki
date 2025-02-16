@@ -20,5 +20,5 @@ In this meeting, the main objective is to get to know each other. In addition, a
 * Marcos Llanos
 * Natalia Blanco
 ## Distribution of Documentation
-
+The documentation process was initiated, with tasks distributed in groups of three. Upon completing each section, a pull request will be made for review and integration.
 
