@@ -41,10 +41,10 @@ Documentation items completed, reviewed and merged:
 Documentation items completed but not reviewed:
 3 - Context & scope
 7 - Deployment View
-## Tasks for this week:
+## Tasks for this week
 Finish documentation
 
-## Decisions made:
+## Decisions made
 Git-flow will be used to organize the repository branches.
 In principle, they will be divided into Documentation and Deployment.
 During the meeting, we made a series of decisions regarding the technologies we will use throughout the project, and we have reflected them in the documentation
