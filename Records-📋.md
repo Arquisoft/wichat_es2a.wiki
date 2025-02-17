@@ -47,4 +47,5 @@ Finish documentation
 ## Decisions made:
 Git-flow will be used to organize the repository branches.
 In principle, they will be divided into Documentation and Deployment.
+During the meeting, we made a series of decisions regarding the technologies we will use throughout the project, and we have reflected them in the documentation
 
