@@ -34,11 +34,15 @@ During the meeting, a Kanban planner was implemented to record all tasks and str
 * Marcos Llanos
 * Natalia Blanco
 ## Revision of Documentation
+
 Documentation items completed, reviewed and merged:
+
 * 1 - Introduction & goals
 * 2 - Constraints
 * 12 - Glossary
+
 Documentation items completed but not reviewed:
+
 * 3 - Context & scope
 * 7 - Deployment View
 ## Tasks for this week
