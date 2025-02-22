@@ -61,6 +61,9 @@
 * Write daily report of day 17/02/25.
   * [17/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/30)
 
+### Other tasks
+* Try to solve problems with broken links in README and packages
+
 
 ✅ Check the associated issue → [Self Report 1 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/26)
 
