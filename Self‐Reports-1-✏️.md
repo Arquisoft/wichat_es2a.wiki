@@ -59,7 +59,7 @@
   *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6)
   *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7)
 * Write daily report of day 17/02/25.
-  * [17/02/2025 - Meeting Record] (https://github.com/Arquisoft/wichat_es2a/issues/30)
+  * [17/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/30)
 
 
 ✅ Check the associated issue → [Self Report 1 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/26)
