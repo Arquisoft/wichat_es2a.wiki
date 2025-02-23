@@ -1,0 +1,5 @@
+# [Home 🏠](https://github.com/Arquisoft/wichat_es2a/wiki)
+### [Records 📋](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B)
+* [Record 1: 03/02/2024](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-1-)
+* [Record 2: 10/02/2024](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-2-)
+* [Record 3: 17/02/2024](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-3-)
