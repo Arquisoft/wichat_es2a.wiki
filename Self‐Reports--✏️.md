@@ -50,10 +50,21 @@ Completed Tasks
 ***
 
 
-## Hugo Fernández 
+## Hugo Fernández
+
+### Completed Tasks
+* Write sections 1 and 4 of the documentation
+  *  [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/issues/8)
+  *  [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/issues/13)
+* Review sections 12, 3, 5 and 6 of the documentation
+  *  [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/issues/14)
+  *  [Documentation #8 - Crosscutting Concepts](https://github.com/Arquisoft/wichat_es2a/issues/10)
+
+### Other tasks
+* Researched and proposed GItFlow as a branching method in Git.
+* Attempted to deploy de application locally
 
 ✅ Check the associated issue → [Self Report 1 - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/28)
-
 
 ***
 
