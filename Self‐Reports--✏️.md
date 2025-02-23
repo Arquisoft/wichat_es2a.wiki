@@ -13,9 +13,9 @@
   * [03/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/1)
 ### Documentation
 * Developer and colaborator of sections 3, 4 and 5 of the documentation
-  *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4)
-  *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5)
-  *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7)
+  *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/22))
+  *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/32))
+  *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/31))
 
 ✅ Check the associated issue → [Self Report 1 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/24)
 
