@@ -40,7 +40,7 @@ Completed Tasks
     - [Documentation 7 deployment view](https://github.com/Arquisoft/wichat_es2a/pull/20)
     - [Week 1 Risks documentation update](https://github.com/Arquisoft/wichat_es2a/pull/21)
 * Other considerations
-  * There was a problem with the first commit of Documentation #12 - Glossary, that I did it with my university 
+  * There was a problem with the first commit of Documentation #12 - Glossary, it was that I did it with my university 
     account instead of my repository account. That's why that account has 1 commit and my personal account has 
     one less.
 
