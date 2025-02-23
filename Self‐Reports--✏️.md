@@ -81,13 +81,13 @@ Completed Tasks
 
 ### Completed Tasks
 * Write sections 1 and 4 of the documentation
-  *  [Documentation #1 - Introduction & Goals](https://github.com/Arquisoft/wichat_es2a/issues/2)  🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/16))
+  *  [Documentation #1 - Introduction & Goals](https://github.com/Arquisoft/wichat_es2a/issues/2) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/16))
   *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/32))
 * Review sections 2, 3, 5 and 6 of the documentation
-  *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3)
-  *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4)
-  *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6)
-  *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7)
+  *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/19))
+  *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/22))
+  *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/34))
+  *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/31))
 * Write daily report of day 17/02/25.
   * [17/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/30)
 
