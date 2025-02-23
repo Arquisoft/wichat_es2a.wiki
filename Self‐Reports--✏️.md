@@ -24,6 +24,25 @@
 
 
 ## Darío Cristóbal 
+Completed Tasks
+* Write sections 8 and 12 of the documentation
+  * Issues
+    - [Documentation #8 - Crosscutting Concepts](https://github.com/Arquisoft/wichat_es2a/issues/10)
+    - [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/issues/14)
+  * Pull Request
+    - [Glossary terms additions](https://github.com/Arquisoft/wichat_es2a/issues/10)
+    - [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/pull/15)
+* Review sections 7 and 11 of the documentation
+  * Issues
+    - [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/issues/8)
+    - [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/issues/13)
+  * Pull Request
+    - [Documentation 7 deployment view](https://github.com/Arquisoft/wichat_es2a/pull/20)
+    - [Week 1 Risks documentation update](https://github.com/Arquisoft/wichat_es2a/pull/21)
+* Other considerations
+  * There was a problem with the first commit of Documentation #12 - Glossary, that I did it with my university 
+    account instead of my repository account. That's why that account has 1 commit and my personal account has 
+    one less.
 
 ✅ Check the associated issue → [Self Report 1 - Darío Cristóbal](https://github.com/Arquisoft/wichat_es2a/issues/25)
 
