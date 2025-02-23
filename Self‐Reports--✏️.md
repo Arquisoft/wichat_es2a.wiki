@@ -113,6 +113,7 @@ Completed Tasks
   *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/31))
 * Write daily report of day 10/02/25.
   * [10/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/9)
-* Add the team members to the project's README.md
+* Edits in the README.md adding information about the project
+* Changes to the HOME of the Wiki
 
 ✅ Check the associated issue → [Self Report 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/29)
