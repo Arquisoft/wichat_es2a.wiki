@@ -84,7 +84,7 @@ Completed Tasks
   *  [Documentation #1 - Introduction & Goals](https://github.com/Arquisoft/wichat_es2a/issues/2) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/16))
   *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/32))
 * Review sections 2, 3, 5 and 6 of the documentation
-  *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/19))
+  *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/17))
   *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/22))
   *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/34))
   *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/31))
@@ -92,7 +92,7 @@ Completed Tasks
   * [17/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/30)
 
 ### Other tasks
-* Try to solve problems with broken links in README and packages
+* Try to solve problems with broken links in README and packages, without solution 🡲 [Branch](https://github.com/Arquisoft/wichat_es2a/tree/z)
 
 
 ✅ Check the associated issue → [Self Report 1 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/26)
