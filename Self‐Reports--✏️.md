@@ -37,12 +37,16 @@ Completed Tasks
   * Pull Request
     - [Glossary terms additions](https://github.com/Arquisoft/wichat_es2a/issues/10)
     - [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/pull/15)
-* Review sections 7 and 11 of the documentation
+* Review sections 7, 9, 10 and 11 of the documentation
   * Issues
     - [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/issues/8)
+    - [Documentation #9 - Architectural Decisions](https://github.com/Arquisoft/wichat_es2a/issues/11)
+    - [Documentation #10 - Quality Requirements}(https://github.com/Arquisoft/wichat_es2a/issues/12)
     - [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/issues/13)
   * Pull Request
     - [Documentation 7 deployment view](https://github.com/Arquisoft/wichat_es2a/pull/20)
+    - [Documentation #7 architectural decisions](https://github.com/Arquisoft/wichat_es2a/pull/36)
+    - [Documentation #10 - Quality requirements](https://github.com/Arquisoft/wichat_es2a/pull/35)
     - [Week 1 Risks documentation update](https://github.com/Arquisoft/wichat_es2a/pull/21)
 * Other considerations
   * There was a problem with the first commit of Documentation #12 - Glossary, it was that I did it with my university 
