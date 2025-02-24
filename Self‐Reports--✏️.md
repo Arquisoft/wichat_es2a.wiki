@@ -62,7 +62,7 @@ Completed Tasks
 ## Hugo Fernández
 
 ### Completed Tasks
-* Write sections 1 and 4 of the documentation
+* Write sections 7 and 11 of the documentation
   *  [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/issues/8)
   *  [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/issues/13)
 * Review sections 8, 9, 10 and 12 of the documentation
