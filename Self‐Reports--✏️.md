@@ -70,6 +70,20 @@ Completed Tasks
 
 
 ## Hugo Prendes 
+### Completed Tasks:
+* Sections 9 and 10 of the documentation
+  * [Documentation #9 - Architecture Decisions](https://github.com/Arquisoft/wichat_es2a/issues/11)
+  * [Documentation #10 - Quality Requirements](https://github.com/Arquisoft/wichat_es2a/issues/12)
+* Review pull requests for sections 7, 8, 11 and 12 of the documentation
+  * [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/pull/20)
+  * [Documentation #8 - Crosscutting Concepts](https://github.com/Arquisoft/wichat_es2a/pull/23)
+  * [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/pull/21)
+  * [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/pull/15)
+
+### Other tasks:
+* Research about use of Gitflow VS Trunk-Based Development
+* Discussed Architecture Decisions with other team members
+* Research about Mistral and LLMs
 
 ✅ Check the associated issue → [Self Report 1 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/27)
 
