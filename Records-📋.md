@@ -53,3 +53,26 @@ Git-flow will be used to organize the repository branches.
 In principle, they will be divided into Documentation and Deployment.
 During the meeting, we made a series of decisions regarding the technologies we will use throughout the project, and we have reflected them in the documentation
 
+# Record 4 ✅
+> Date: 24/02/2025
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Hugo Prendes
+* Marcos Llanos
+* Natalia Blanco
+
+## Revision of Documentation
+* Use of SVG for images and diagrams
+* Add terms to section #2 
+* Add diagram on how services communicate with the rest
+* Change domain model in section #8 to Node structure
+* Add priorities to Quality Requirements in section #9 and correct syntax errors
+
+## Tasks for this week
+* Fix and complete documentation
+* Implement basic functionality of the system (high level requirements)
+
+## Decisions made
+* Implement home view with a menu for next week (login, register,
