@@ -16,6 +16,11 @@
   *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/22))
   *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/32))
   *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/31))
+* Review sections 1, 2 and 5 of the documentation.
+   *  [Documentation #1 - Introduction & Goals](https://github.com/Arquisoft/wichat_es2a/issues/2) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/16))
+   *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/17))
+   *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/34))
+
 
 ✅ Check the associated issue → [Self Report 1 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/24)
 
