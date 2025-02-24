@@ -41,7 +41,7 @@ Completed Tasks
   * Issues
     - [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/issues/8)
     - [Documentation #9 - Architectural Decisions](https://github.com/Arquisoft/wichat_es2a/issues/11)
-    - [Documentation #10 - Quality Requirements}(https://github.com/Arquisoft/wichat_es2a/issues/12)
+    - [Documentation #10 - Quality Requirements](https://github.com/Arquisoft/wichat_es2a/issues/12)
     - [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/issues/13)
   * Pull Request
     - [Documentation 7 deployment view](https://github.com/Arquisoft/wichat_es2a/pull/20)
