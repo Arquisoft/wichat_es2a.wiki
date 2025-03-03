@@ -76,3 +76,25 @@ During the meeting, we made a series of decisions regarding the technologies we 
 
 ## Decisions made
 * Implement home view with a menu for next week (login, register, ...).
+
+# Record 5 ✅
+> Date: 03/03/2025
+
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Hugo Prendes
+* Marcos Llanos
+* Natalia Blanco
+
+## Tasks done last week
+* Correct the documentation.
+* Search libraries for components of react.
+
+## Tasks done in class
+* We tried to use neobrutalism library but we discarded it.
+
+## Tasks for this week
+* Implement basic functionality of the system (high level requirements).
+* Implement basic functionality of the game.
