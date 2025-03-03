@@ -75,4 +75,4 @@ During the meeting, we made a series of decisions regarding the technologies we 
 * Implement basic functionality of the system (high level requirements)
 
 ## Decisions made
-* Implement home view with a menu for next week (login, register,
+* Implement home view with a menu for next week (login, register, ...).
