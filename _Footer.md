@@ -1,5 +1,5 @@
 # [Home 🏠](https://github.com/Arquisoft/wichat_es2a/wiki)
-[External Records](https://github.com/Arquisoft/wichat_es2a/wiki/External-Records-%F0%9F%93%8B)
+### [External Records 📋](https://github.com/Arquisoft/wichat_es2a/wiki/External-Records-%F0%9F%93%8B)
 * [External Record 1: 05/03/2025](https://github.com/Arquisoft/wichat_es2a/wiki/External-Records-%F0%9F%93%8B#external-record-1-)
 
 ### [Records 📋](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B)
