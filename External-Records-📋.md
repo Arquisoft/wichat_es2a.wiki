@@ -1,4 +1,4 @@
-# External Record 1
+# External Record 1 ✅
 ### 05/03/25
 ## Assistants
 - Dario Cristobal Gonzalez
