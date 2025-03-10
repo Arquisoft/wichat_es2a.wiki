@@ -98,3 +98,28 @@ During the meeting, we made a series of decisions regarding the technologies we 
 ## Tasks for this week
 * Implement basic functionality of the system (high level requirements).
 * Implement basic functionality of the game.
+
+# Record 6 ✅
+> Date: 10/03/2025
+
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Hugo Prendes
+* Marcos Llanos
+* Natalia Blanco
+
+## Tasks done last week
+* Configured LLMs
+* Added logo
+* Frontend of the ranking
+* User list
+* Started with the use of Wikidata
+* Friend management
+
+## Tasks done in class
+* Organized the structure of the project and the tasks to complete.
+
+## Tasks for this week
+* Finish the tasks of the first sprint.
