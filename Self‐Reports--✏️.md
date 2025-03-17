@@ -178,14 +178,14 @@
 
 ## Darío Cristóbal  
 ### Contributions
-* Implementation of the add friends functionality and its management.
-* Implementation of the functionality to save game statistics.
-* Creation tests to test the functionality of friend management and saving game statistics.
+* Implementation of the add friends functionality and its management. (Backend)
+* Implementation of the functionality to save game statistics. (Backend)
+* Creation tests to test the functionality of friend management and saving game statistics. (Backend)
 ### Completed Tasks:
-- [Create add friends functionality](https://github.com/Arquisoft/wichat_es2a/issues/50)
-- [Create tests to add friends](https://github.com/Arquisoft/wichat_es2a/issues/52)
-- [Create save game statistics functionality](https://github.com/Arquisoft/wichat_es2a/issues/75)
-- [Create tests to save game statistics](https://github.com/Arquisoft/wichat_es2a/issues/75)
+- [Create add friends functionality (Backend)](https://github.com/Arquisoft/wichat_es2a/issues/50)
+- [Create tests to add friends (Backend)](https://github.com/Arquisoft/wichat_es2a/issues/52)
+- [Create save game statistics functionality (Backend)](https://github.com/Arquisoft/wichat_es2a/issues/75)
+- [Create tests to save game statistics (Backend)](https://github.com/Arquisoft/wichat_es2a/issues/75)
 ### Completed Pull Requests
 - [Implementation and test of save game statistics](https://github.com/Arquisoft/wichat_es2a/pull/76)
 - [Friend management](https://github.com/Arquisoft/wichat_es2a/pull/61)
