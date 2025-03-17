@@ -250,6 +250,6 @@
 - [🔗 Development Front-End service](https://github.com/Arquisoft/wichat_es2a/pull/79)  
 
 ### 📌 **For a detailed breakdown, check the associated issue:**  
-👉 [Self Reports 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/wiki/Self%E2%80%90Reports--%E2%9C%8F%EF%B8%8F#marcos-llanos-1)  
+👉 [Self Reports 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/68)  
 
 ***
