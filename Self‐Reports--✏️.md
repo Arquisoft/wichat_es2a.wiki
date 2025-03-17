@@ -142,3 +142,36 @@ Completed Tasks
 * Changes to the HOME of the Wiki
 
 ✅ Check the associated issue → [Self Report 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/29)
+
+***
+
+# Self-Reports 2
+
+***
+
+## David Covián 
+### Contributions
+* Create a user list and participate in its management.
+* Creating a wikidata model, service, and repository
+* Create endpoints for using wikidata
+* Create tests to test wikidata functionalities
+### Completed Tasks:
+- [Create user listing functionality](https://github.com/Arquisoft/wichat_es2a/issues/49)
+- [Create add friends functionality](https://github.com/Arquisoft/wichat_es2a/issues/50)
+- [Create tests to list users](https://github.com/Arquisoft/wichat_es2a/issues/51)
+- [Create tests to add friends](https://github.com/Arquisoft/wichat_es2a/issues/52)
+- [Create get user functionality](https://github.com/Arquisoft/wichat_es2a/issues/53)
+- [Create get user tests](https://github.com/Arquisoft/wichat_es2a/issues/54)
+- [Create and configure Wikidata](https://github.com/Arquisoft/wichat_es2a/issues/64)
+- [Create Wikidata tests](https://github.com/Arquisoft/wichat_es2a/issues/65)
+- [Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66)
+### Completed Pull Requests
+- [List users, get user and tests](https://github.com/Arquisoft/wichat_es2a/pull/58)
+- [Basic functionality of wikidata](https://github.com/Arquisoft/wichat_es2a/pull/67)
+### Reviews in Pull Request
+- [Implementation and test of save game statistics](https://github.com/Arquisoft/wichat_es2a/pull/76)
+- [Friend management](https://github.com/Arquisoft/wichat_es2a/pull/61)
+
+✅ Check the associated issue → [Self Report 2 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/69)
+
+***
