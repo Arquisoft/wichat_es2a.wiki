@@ -259,7 +259,7 @@
 * Updated documentation on ADRs.
   * [Documentation #9 - Architecture Decisions - Gemini LLM](https://github.com/Arquisoft/wichat_es2a/issues/59)
   * [Documentation #9 - Architecture Decisions - Neobrutalism components](https://github.com/Arquisoft/wichat_es2a/issues/46)
-* Integrated LLM service use into frontend components
+* Integrated LLM service use into frontend components.
   * [Integrate LLM service with Frontend](https://github.com/Arquisoft/wichat_es2a/issues/77)
 
 ### Other tasks:
