@@ -213,7 +213,7 @@
 ## Marcos Llanos
 ### 🚀 **Contributions**  
 * 🔹 Design and development of game Front-End including next tasks:
-* 🔹 Design and development of a game panel view consisting of the question, the image and the buttons with their possible answers obtain from Wikidata
+* 🔹 Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
 * 🔹 Design and development of a chat panel view consisting of a messages panel and text field to add new one
 * 🔹 Implementation of wikidata service connection in Front-End ([🔗 Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66))
 * 🔹 Implementation of game functionality (validate answers, generate new one...) 
@@ -229,5 +229,27 @@
 
 ### 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report 2 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/71)  
+
+***
+
+## Natalia Blnaco
+### 🚀 **Contributions**  
+* 🔹 Design and development of game Front-End including next tasks:
+* 🔹 Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
+* 🔹 Design and development of a chat panel view consisting of a messages panel and text field to add new one
+* 🔹 Implementation of wikidata service connection in Front-End ([🔗 Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66))
+* 🔹 Implementation of game functionality (validate answers, generate new one, show a messages...) 
+
+### ✅ **Completed Tasks**  
+📌 **Front-End**  
+- [🔗 Create Game View](https://github.com/Arquisoft/wichat_es2a/issues/63)  
+- [🔗 Create Chat View](https://github.com/Arquisoft/wichat_es2a/issues/62)  
+
+### ✅ **Completed Pull Requests**  
+📝 **Implementation and review**  
+- [🔗 Development Front-End service](https://github.com/Arquisoft/wichat_es2a/pull/79)  
+
+### 📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Reports 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/wiki/Self%E2%80%90Reports--%E2%9C%8F%EF%B8%8F#marcos-llanos-1)  
 
 ***
