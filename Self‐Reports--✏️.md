@@ -213,7 +213,7 @@
 ## Marcos Llanos
 ### 🚀 **Contributions**  
 * 🔹 Design and development of game Front-End including next tasks:
-* 🔹 Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
+* 🔹 Design and development of a game panel view consisting of the question, the image and the buttons with their possible answers obtain from Wikidata
 * 🔹 Design and development of a chat panel view consisting of a messages panel and text field to add new one
 * 🔹 Implementation of wikidata service connection in Front-End ([🔗 Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66))
 * 🔹 Implementation of game functionality (validate answers, generate new one...) 
