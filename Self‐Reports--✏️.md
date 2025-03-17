@@ -264,6 +264,6 @@
 
 ### Other tasks:
 * Attempted to implement LLM service on Mistral 7B but didn't work as expected. Switched to Gemini model (Hugo Fernández implemented it later on).
-  * [Configure LLMs](https://github.com/Arquisoft/wichat_es2a/issues/77)
+  * [Configure LLMs](https://github.com/Arquisoft/wichat_es2a/issues/55)
 
 ✅ Check the associated issue → [Self Report 2 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/73)
