@@ -29,7 +29,7 @@
 
 
 ## Darío Cristóbal 
-Completed Tasks
+### Completed Tasks
 * Write sections 8 and 12 of the documentation
   * Issues
     - [Documentation #8 - Crosscutting Concepts](https://github.com/Arquisoft/wichat_es2a/issues/10)
@@ -48,7 +48,7 @@ Completed Tasks
     - [Documentation #7 architectural decisions](https://github.com/Arquisoft/wichat_es2a/pull/36)
     - [Documentation #10 - Quality requirements](https://github.com/Arquisoft/wichat_es2a/pull/35)
     - [Week 1 Risks documentation update](https://github.com/Arquisoft/wichat_es2a/pull/21)
-* Other considerations
+### Other considerations
   * There was a problem with the first commit of Documentation #12 - Glossary, it was that I did it with my university 
     account instead of my repository account. That's why that account has 1 commit and my personal account has 
     one less.
@@ -173,5 +173,26 @@ Completed Tasks
 - [Friend management](https://github.com/Arquisoft/wichat_es2a/pull/61)
 
 ✅ Check the associated issue → [Self Report 2 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/69)
+
+***
+
+## Darío Cristóbal  
+### Contributions
+* Implementation of the add friends functionality and its management.
+* Implementation of the functionality to save game statistics.
+* Creation tests to test the functionality of friend management and saving game statistics.
+### Completed Tasks:
+- [Create add friends functionality](https://github.com/Arquisoft/wichat_es2a/issues/50)
+- [Create tests to add friends](https://github.com/Arquisoft/wichat_es2a/issues/52)
+- [Create save game statistics functionality](https://github.com/Arquisoft/wichat_es2a/issues/75)
+- [Create tests to save game statistics](https://github.com/Arquisoft/wichat_es2a/issues/75)
+### Completed Pull Requests
+- [Implementation and test of save game statistics](https://github.com/Arquisoft/wichat_es2a/pull/76)
+- [Friend management](https://github.com/Arquisoft/wichat_es2a/pull/61)
+### Reviews in Pull Request
+- [List users, get user and tests](https://github.com/Arquisoft/wichat_es2a/pull/58)
+- [Basic functionality of wikidata](https://github.com/Arquisoft/wichat_es2a/pull/67)
+
+✅ Check the associated issue → [Self Report 2 - Darío Cristóbal](https://github.com/Arquisoft/wichat_es2a/issues/70)
 
 ***
