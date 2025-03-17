@@ -267,3 +267,25 @@
   * [Configure LLMs](https://github.com/Arquisoft/wichat_es2a/issues/55)
 
 ✅ Check the associated issue → [Self Report 2 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/73)
+
+***
+
+## Hugo Fernández
+### 🚀 **Contributions**  
+* 🔹 Design and development of llm-service
+* 🔹 LLM configuration
+* 🔹 LLM context history database
+* 🔹 Implementation of the user conversational logic
+* 🔹 Cloud deployment
+
+### ✅ **Completed Tasks**  
+📌 **Back-End**  
+- [🔗 LLM Configuration](https://github.com/Arquisoft/wichat_es2a/issues/55)  
+- [🔗 Cloud Deployment](https://github.com/Arquisoft/wichat_es2a/issues/80)  
+
+### ✅ **Completed Pull Requests**  
+📝 **Implementation and review**  
+- [🔗 LLM Configuration](https://github.com/Arquisoft/wichat_es2a/pull/78)  
+
+### 📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Reports 2 - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/72)  
