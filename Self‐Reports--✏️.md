@@ -253,3 +253,17 @@
 👉 [Self Reports 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/68)  
 
 ***
+
+## Hugo Prendes 
+### Completed Tasks:
+* Updated documentation on ADRs.
+  * [Documentation #9 - Architecture Decisions - Gemini LLM](https://github.com/Arquisoft/wichat_es2a/issues/59)
+  * [Documentation #9 - Architecture Decisions - Neobrutalism components](https://github.com/Arquisoft/wichat_es2a/issues/46)
+* Integrated LLM service use into frontend components
+  * [Integrate LLM service with Frontend](https://github.com/Arquisoft/wichat_es2a/issues/77)
+
+### Other tasks:
+* Attempted to implement LLM service on Mistral 7B but didn't work as expected. Switched to Gemini model (Hugo Fernández implemented it later on).
+  * [Configure LLMs](https://github.com/Arquisoft/wichat_es2a/issues/77)
+
+✅ Check the associated issue → [Self Report 2 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/73)
