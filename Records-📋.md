@@ -123,3 +123,32 @@ During the meeting, we made a series of decisions regarding the technologies we 
 
 ## Tasks for this week
 * Finish the tasks of the first sprint.
+
+# Record 7
+> Date: 17/03/2025
+
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Hugo Prendes
+* Marcos Llanos
+* Natalia Blanco
+
+## Sprint Review
+### Bugs found
+- The game never ends. It should end after a certain number of questions or a certain amount of time has elapsed.
+- The LLM is not working properly.
+- The navigation buttons do not work properly.
+- We need to improve the way we show whether an answer is correct or incorrect.
+- Deploy on the internet instead of locally.
+- You should be able to see a user's statistics.
+### Tasks for next week
+- Those who made backend, must make frontend
+  - David needs to implement the friend management view.
+  - Darío needs to implement view statistics.
+- Improve game design
+- Complete the LLM
+- Try to deploy
+
+
