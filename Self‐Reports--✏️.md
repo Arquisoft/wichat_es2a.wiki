@@ -1,9 +1,7 @@
-# Self-Reports 1
+# 📝 Self-Reports 1
 
-***
-
-## David Covián 
-### Contributions
+## 👤 David Covián 
+### 🚀 Contributions
 * Find information about tools and technology.
 * Documentation reviewer
 * Create projects and Kanban boards
@@ -11,33 +9,33 @@
 * Create sections of wiki ("Self-Report 1" and "Records")
 * Collaborate in the writing of daily reports.
   * [03/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/1)
-### Documentation
-* Developer and colaborator of sections 3, 4 and 5 of the documentation
+### 📚 Documentation
+* 👨‍💻 Developer and colaborator of sections 3, 4 and 5 of the documentation
   *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/22))
   *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/32))
   *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/31))
-* Review sections 1, 2 and 5 of the documentation.
+* 🔄 Review sections 1, 2 and 5 of the documentation.
    *  [Documentation #1 - Introduction & Goals](https://github.com/Arquisoft/wichat_es2a/issues/2) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/16))
    *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/17))
    *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/34))
 
 
-✅ Check the associated issue → [Self Report 1 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/24)
+🔗 Check the associated issue → [Self Report 1 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/24)
 
 
 ***
 
 
-## Darío Cristóbal 
-### Completed Tasks
-* Write sections 8 and 12 of the documentation
+## 👤 Darío Cristóbal 
+### ✅ Completed Tasks
+* ✍️ Write sections 8 and 12 of the documentation
   * Issues
     - [Documentation #8 - Crosscutting Concepts](https://github.com/Arquisoft/wichat_es2a/issues/10)
     - [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/issues/14)
   * Pull Request
     - [Glossary terms additions](https://github.com/Arquisoft/wichat_es2a/issues/10)
     - [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/pull/15)
-* Review sections 7, 9, 10 and 11 of the documentation
+* 🔄 Review sections 7, 9, 10 and 11 of the documentation
   * Issues
     - [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/issues/8)
     - [Documentation #9 - Architectural Decisions](https://github.com/Arquisoft/wichat_es2a/issues/11)
@@ -48,67 +46,67 @@
     - [Documentation #7 architectural decisions](https://github.com/Arquisoft/wichat_es2a/pull/36)
     - [Documentation #10 - Quality requirements](https://github.com/Arquisoft/wichat_es2a/pull/35)
     - [Week 1 Risks documentation update](https://github.com/Arquisoft/wichat_es2a/pull/21)
-### Other considerations
+### ⚙️ Other considerations
   * There was a problem with the first commit of Documentation #12 - Glossary, it was that I did it with my university 
     account instead of my repository account. That's why that account has 1 commit and my personal account has 
     one less.
 
-✅ Check the associated issue → [Self Report 1 - Darío Cristóbal](https://github.com/Arquisoft/wichat_es2a/issues/25)
+🔗 Check the associated issue → [Self Report 1 - Darío Cristóbal](https://github.com/Arquisoft/wichat_es2a/issues/25)
 
 
 ***
 
 
-## Hugo Fernández
+## 👤 Hugo Fernández
 
-### Completed Tasks
-* Write sections 7 and 11 of the documentation
+### ✅ Completed Tasks
+* ✍️ Write sections 7 and 11 of the documentation
   *  [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/issues/8)
   *  [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/issues/13)
-* Review sections 8, 9, 10 and 12 of the documentation
+* 🔄 Review sections 8, 9, 10 and 12 of the documentation
   *  [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/issues/14)
   *  [Documentation #8 - Crosscutting Concepts](https://github.com/Arquisoft/wichat_es2a/issues/10)
   *  [Documentation #10 - Quality Requirements](https://github.com/Arquisoft/wichat_es2a/issues/12)
   *  [Documentation #9 - Architectural Decisions](https://github.com/Arquisoft/wichat_es2a/issues/11)
 
-### Other tasks
+### 💻 Other tasks
 * Researched and proposed GitFlow as a branching method in Git.
 * Deployed the application locally.
 
-✅ Check the associated issue → [Self Report 1 - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/28)
+🔗 Check the associated issue → [Self Report 1 - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/28)
 
 ***
 
 
-## Hugo Prendes 
-### Completed Tasks:
-* Sections 9 and 10 of the documentation
+## 👤 Hugo Prendes 
+### ✅ Completed Tasks:
+* ✍️ Sections 9 and 10 of the documentation
   * [Documentation #9 - Architecture Decisions](https://github.com/Arquisoft/wichat_es2a/issues/11)
   * [Documentation #10 - Quality Requirements](https://github.com/Arquisoft/wichat_es2a/issues/12)
-* Review pull requests for sections 7, 8, 11 and 12 of the documentation
+* 🔄 Review pull requests for sections 7, 8, 11 and 12 of the documentation
   * [Documentation #7 - Deployment View](https://github.com/Arquisoft/wichat_es2a/pull/20)
   * [Documentation #8 - Crosscutting Concepts](https://github.com/Arquisoft/wichat_es2a/pull/23)
   * [Documentation #11 - Risks & Technical Debt](https://github.com/Arquisoft/wichat_es2a/pull/21)
   * [Documentation #12 - Glossary](https://github.com/Arquisoft/wichat_es2a/pull/15)
 
-### Other tasks:
+### ⚙️ Other tasks:
 * Research about use of Gitflow VS Trunk-Based Development
 * Discussed Architecture Decisions with other team members
 * Research about Mistral and LLMs
 
-✅ Check the associated issue → [Self Report 1 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/27)
+🔗 Check the associated issue → [Self Report 1 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/27)
 
 
 ***
 
 
-## Marcos Llanos 
+## 👤 Marcos Llanos 
 
-### Completed Tasks
-* Write sections 1 and 4 of the documentation
+### ✅ Completed Tasks
+* ✍️ Write sections 1 and 4 of the documentation
   *  [Documentation #1 - Introduction & Goals](https://github.com/Arquisoft/wichat_es2a/issues/2) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/16))
   *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/32))
-* Review sections 2, 3, 5 and 6 of the documentation
+* 🔄 Review sections 2, 3, 5 and 6 of the documentation
   *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/17))
   *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/22))
   *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/34))
@@ -116,41 +114,41 @@
 * Write daily report of day 17/02/25.
   * [17/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/30)
 
-### Other tasks
+### ⚙️ Other Tasks
 * Try to solve problems with broken links in README and packages, without solution 🡲 [Branch](https://github.com/Arquisoft/wichat_es2a/tree/z)
 
 
-✅ Check the associated issue → [Self Report 1 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/26)
+🔗 Check the associated issue → [Self Report 1 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/26)
 
 
 ***
 
 
-## Natalia Blanco 
-### Completed Tasks
-* Write sections 2 and 5 of the documentation
+## 👤 Natalia Blanco 
+### ✅ Completed Tasks
+* ✍️ Write sections 2 and 5 of the documentation
   *  [Documentation #2 - Architecture Constraints](https://github.com/Arquisoft/wichat_es2a/issues/3) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/17))
   *  [Documentation #5 - Building Block Build](https://github.com/Arquisoft/wichat_es2a/issues/6) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/34))
-* Review sections 1, 3, 4 and 6 of the documentation
+
+* 🔄 Review sections 1, 3, 4 and 6 of the documentation
   *  [Documentation #1 - Introduction & Goals](https://github.com/Arquisoft/wichat_es2a/issues/2) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/16))
   *  [Documentation #3 - Context & Scope](https://github.com/Arquisoft/wichat_es2a/issues/4) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/22))
   *  [Documentation #4 - Solution Strategy](https://github.com/Arquisoft/wichat_es2a/issues/5) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/32))
   *  [Documentation #6 - Runtime View](https://github.com/Arquisoft/wichat_es2a/issues/7) 🡲 ([Pull Request📋](https://github.com/Arquisoft/wichat_es2a/pull/31))
+
+### ⚙️ Other Tasks
 * Write daily report of day 10/02/25.
   * [10/02/2025 - Meeting Record](https://github.com/Arquisoft/wichat_es2a/issues/9)
 * Edits in the README.md adding information about the project
 * Changes to the HOME of the Wiki
 
-✅ Check the associated issue → [Self Report 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/29)
+🔗 Check the associated issue → [Self Report 1 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/29)
 
 ***
 
-# Self-Reports 2
+# 📝 Self-Reports 2
 
-***
-
-
-## David Covián 
+## 👤 David Covián 
 ### 🚀 **Contributions**  
 🔹 Implemented and managed user listing functionality.  
 🔹 Designed and developed a **Wikidata** model, service, and repository.  
@@ -188,7 +186,7 @@
 
 ***
 
-## Darío Cristóbal  
+## 👤 Darío Cristóbal  
 ### Contributions
 * Implementation of the add friends functionality and its management. (Backend)
 * Implementation of the functionality to save game statistics. (Backend)
@@ -210,13 +208,13 @@
 ***
 
 
-## Marcos Llanos
+## 👤 Marcos Llanos
 ### 🚀 **Contributions**  
-* 🔹 Design and development of game Front-End including next tasks:
-* 🔹 Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
-* 🔹 Design and development of a chat panel view consisting of a messages panel and text field to add new one
-* 🔹 Implementation of wikidata service connection in Front-End ([🔗 Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66))
-* 🔹 Implementation of game functionality (validate answers, generate new one...) 
+* Design and development of game Front-End including next tasks:
+* Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
+* Design and development of a chat panel view consisting of a messages panel and text field to add new one
+* Implementation of wikidata service connection in Front-End ([🔗 Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66))
+* Implementation of game functionality (validate answers, generate new one...) 
 
 ### ✅ **Completed Tasks**  
 📌 **Front-End**  
@@ -232,13 +230,13 @@
 
 ***
 
-## Natalia Blnaco
+## 👤 Natalia Blnaco
 ### 🚀 **Contributions**  
-* 🔹 Design and development of game Front-End including next tasks:
-* 🔹 Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
-* 🔹 Design and development of a chat panel view consisting of a messages panel and text field to add new one
-* 🔹 Implementation of wikidata service connection in Front-End ([🔗 Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66))
-* 🔹 Implementation of game functionality (validate answers, generate new one, show a messages...) 
+* Design and development of game Front-End including next tasks:
+* Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
+* Design and development of a chat panel view consisting of a messages panel and text field to add new one
+* Implementation of wikidata service connection in Front-End ([🔗 Create Wikidata endpoint](https://github.com/Arquisoft/wichat_es2a/issues/66))
+* Implementation of game functionality (validate answers, generate new one, show a messages...) 
 
 ### ✅ **Completed Tasks**  
 📌 **Front-End**  
@@ -254,7 +252,7 @@
 
 ***
 
-## Hugo Prendes 
+## 👤 Hugo Prendes 
 ### Completed Tasks:
 * Updated documentation on ADRs.
   * [Documentation #9 - Architecture Decisions - Gemini LLM](https://github.com/Arquisoft/wichat_es2a/issues/59)
@@ -270,13 +268,13 @@
 
 ***
 
-## Hugo Fernández
+## 👤 Hugo Fernández
 ### 🚀 **Contributions**  
-* 🔹 Design and development of llm-service
-* 🔹 LLM configuration
-* 🔹 LLM context history database
-* 🔹 Implementation of the user conversational logic
-* 🔹 Cloud deployment
+* Design and development of llm-service
+* LLM configuration
+* LLM context history database
+* Implementation of the user conversational logic
+* Cloud deployment
 
 ### ✅ **Completed Tasks**  
 📌 **Back-End**  
