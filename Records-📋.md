@@ -124,7 +124,7 @@ During the meeting, we made a series of decisions regarding the technologies we 
 ## Tasks for this week
 * Finish the tasks of the first sprint.
 
-# Record 7
+# Record 7 ✅
 > Date: 17/03/2025
 
 ## Attendees
@@ -151,4 +151,26 @@ During the meeting, we made a series of decisions regarding the technologies we 
 - Complete the LLM
 - Try to deploy
 
+# Record 8 ✅
+> Date: 24/03/2025
 
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Marcos Llanos
+* Natalia Blanco
+
+## No attendees
+* Hugo Prendes. He couldn't come because he had a medical appointment.
+
+## Tasks done last week
+* Implement the login, add users, and logout
+* Fix the LLM
+* Add colors to the correct and incorrect buttons in the game
+* Add a final window with results in the game
+
+## Tasks for this week
+* Add the countdown for the questions
+* Fix the navigation bar
+* Move the routes to the gateway
