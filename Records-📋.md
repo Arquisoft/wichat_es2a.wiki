@@ -197,3 +197,4 @@ During the meeting, we made a series of decisions regarding the technologies we 
 * Solve problems with chrnometer
 * API connection
 * Test deployment
+* Implement e2e test
