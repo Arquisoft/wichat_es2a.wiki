@@ -174,3 +174,26 @@ During the meeting, we made a series of decisions regarding the technologies we 
 * Add the countdown for the questions
 * Fix the navigation bar
 * Move the routes to the gateway
+
+# Record 9 ✅
+> Date: 31/03/2025
+
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Marcos Llanos
+* Natalia Blanco
+* Hugo Prendes
+
+## Tasks done last week
+* Add wikidata to gateway service
+* Implement contact and profile view
+* Implement friends frontend
+* Implement games history
+* Deployment workflows
+
+## Tasks for this week
+* Solve problems with chrnometer
+* API connection
+* Test deployment
