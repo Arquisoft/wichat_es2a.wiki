@@ -286,4 +286,39 @@
 - [🔗 LLM Configuration](https://github.com/Arquisoft/wichat_es2a/pull/78)  
 
 ### 📌 **For a detailed breakdown, check the associated issue:**  
-👉 [Self Reports 2 - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/72)  
+👉 [Self Reports 2 - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/72) 
+
+
+***
+# 📝 Self-Reports 2
+
+***
+
+## 👤 Natalia Blnaco
+### 🚀 **Contributions**  
+- Developed and styled multiple front-end pages, including Profile and Contact, with responsive design and user-friendly interfaces.
+- Enhanced authentication flows, including login/logout functionality, route protection, and form validation to improve user experience and security.
+- Contributed to internationalization efforts, initiating the integration of multi-language support (**currently in progress**).
+- Participated in the testing process, implementing end-to-end tests for game features to ensure application reliability.
+
+### ✅ **Completed Tasks**  
+📌 **Front-End**  
+- [🔗 Implement Contact Page](https://github.com/Arquisoft/wichat_es2a/issues/105)
+- [🔗 Implement Profile Page](https://github.com/Arquisoft/wichat_es2a/issues/104)
+- [🔗 Protect Routes and Implement Logout Functionality](https://github.com/Arquisoft/wichat_es2a/issues/90)
+- [🔗 Improve User Registration and Login with Validation and Enhanced](https://github.com/Arquisoft/wichat_es2a/issues/89)
+- [🔗 Add Internationalization Support (not finished)](https://github.com/Arquisoft/wichat_es2a/issues/118)
+
+🧪 **Tests**
+- [🔗 Test e2e Game](https://github.com/Arquisoft/wichat_es2a/issues/100)
+
+
+### ✅ **Completed Pull Requests**  
+📝 **Implementation and review**  
+- [🔗 Implement e2e test for game ](https://github.com/Arquisoft/wichat_es2a/pull/133)
+- [🔗 Add Profile & Contact Pages with Theme Integration & UX Fixes & Countdown component](https://github.com/Arquisoft/wichat_es2a/pull/103)
+- [🔗 Enhance Home page, Login flow, and Add User functionality with custom theme and user validation](https://github.com/Arquisoft/wichat_es2a/pull/91)
+### 📌 **For a detailed breakdown, check the associated issue:**  
+
+
+***
