@@ -292,8 +292,6 @@
 ***
 # 📝 Self-Reports 3
 
-***
-
 ## 👤 Natalia Blanco
 ### 🚀 **Contributions**  
 - Developed and styled multiple front-end pages, including Profile and Contact, with responsive design and user-friendly interfaces.
@@ -319,6 +317,6 @@
 - [🔗 Add Profile & Contact Pages with Theme Integration & UX Fixes & Countdown component](https://github.com/Arquisoft/wichat_es2a/pull/103)
 - [🔗 Enhance Home page, Login flow, and Add User functionality with custom theme and user validation](https://github.com/Arquisoft/wichat_es2a/pull/91)
 ### 📌 **For a detailed breakdown, check the associated issue:**  
-
+👉 [Self Reports 3 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/111)
 
 ***
