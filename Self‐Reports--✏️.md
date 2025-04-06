@@ -353,4 +353,33 @@
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report 3 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/112)
 
+## 👤 Darío Cristóbal
+### 🚀 **Contributions**  
+ * Improve Game history backend
+ * Implementation of Game History frontend
+ * Implementation of Group management backend
+ * Implementation of Group management frontend
+ * Created e2e history test
+
+### 📌 **Completed Tasks**  
+- [🔗 Implement game statistics backend](https://github.com/Arquisoft/wichat_es2a/issues/82) 
+- [🔗 Implement game statistics UI](https://github.com/Arquisoft/wichat_es2a/issues/83) 
+- [🔗 Improve game history UI](https://github.com/Arquisoft/wichat_es2a/issues/119) 
+- [🔗 Implements group management backend](https://github.com/Arquisoft/wichat_es2a/issues/125) 
+- [🔗 Implements group management frontend](https://github.com/Arquisoft/wichat_es2a/issues/126) 
+- [🔗 Create history e2e test](https://github.com/Arquisoft/wichat_es2a/issues/135)
+
+🧪 **Tests**
+- [🔗 Test e2e History](https://github.com/Arquisoft/wichat_es2a/issues/135)  
+
+### 🔄 **Completed Pull Requests**  
+- [🔗 Implementation of backend of Game History](https://github.com/Arquisoft/wichat_es2a/pull/84) 
+- [🔗 Implementation of frontend of Game History](https://github.com/Arquisoft/wichat_es2a/pull/101) 
+- [🔗 Improvement of frontend of Game History](https://github.com/Arquisoft/wichat_es2a/pull/120) 
+- [🔗 Implementation of Group Management](https://github.com/Arquisoft/wichat_es2a/pull/134) 
+- [🔗 Added history e2e test](https://github.com/Arquisoft/wichat_es2a/pull/137)
+
+📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Report 3 - Darío Cristóbal](https://github.com/Arquisoft/wichat_es2a/issues/113)
+
 
