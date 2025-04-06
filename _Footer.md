@@ -11,6 +11,7 @@
 * [Record 6: 10/03/2025](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-6-)
 * [Record 7: 17/03/2025](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-7)
 * [Record 8: 24/03/2025](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-8-)
+* [Record 9: 31/03/2025](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-9-)
 
 ### [Self Reports ✏️](https://github.com/Arquisoft/wichat_es2a/wiki/Self%E2%80%90Reports--%E2%9C%8F%EF%B8%8F)
 * [Self Reports 1](https://github.com/Arquisoft/wichat_es2a/wiki/Self%E2%80%90Reports--%E2%9C%8F%EF%B8%8F#self-reports-1)
