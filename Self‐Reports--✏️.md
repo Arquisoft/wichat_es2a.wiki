@@ -340,7 +340,6 @@
 - [🔗 Test e2e Game categories](https://github.com/Arquisoft/wichat_es2a/issues/131)
 
 ### ✅ **Completed Pull Requests**  
-📝 **Implementation and review**  
 - [🔗 First version of countdown chronometer ](https://github.com/Arquisoft/wichat_es2a/pull/103)
 - [🔗 Final version of countdown chronometer, with funcionality ](https://github.com/Arquisoft/wichat_es2a/pull/124)
 - [🔗 Redesign game panel and integrate countdown chronometer ](https://github.com/Arquisoft/wichat_es2a/pull/124)
