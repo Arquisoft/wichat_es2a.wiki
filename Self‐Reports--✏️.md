@@ -320,3 +320,37 @@
 👉 [Self Reports 3 - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/111)
 
 ***
+
+## 👤 David Covián 
+### 🚀 **Contributions**  
+ * Improved queries in wikidata.
+ * Added wikidata to the gateway service
+ * Created a new service that returns user information (penultimate mandatory requirement).
+ * Created a new service that returns information on generated questions (last mandatory requirement).
+ * Improved wikidata unit tests.
+ * Added OpenAPI documentation for ApiService and GatewayService
+ * Created e2e log out test
+
+### 📌 **Completed Tasks**  
+- [🔗 Implements categories in wikidata](https://github.com/Arquisoft/wichat_es2a/issues/85) 
+- [🔗 Refactor wikidata code (improve design)](https://github.com/Arquisoft/wichat_es2a/issues/86)
+- [🔗 Integrate Wikidata endpoints in Gateway Service](https://github.com/Arquisoft/wichat_es2a/issues/95)  
+- [🔗 Getting started with Open API documentation](https://github.com/Arquisoft/wichat_es2a/issues/110) 
+- [🔗 Create API for generated questions](https://github.com/Arquisoft/wichat_es2a/issues/139)
+- [🔗 Create API for users information](https://github.com/Arquisoft/wichat_es2a/issues/138)
+
+🧪 **Tests**
+- [🔗 Test e2e Log out](https://github.com/Arquisoft/wichat_es2a/issues/99)  
+
+### 🔄 **Completed Pull Requests**  
+- [🔗 Improved and fixed wikidata backend](https://github.com/Arquisoft/wichat_es2a/pull/87) 
+- [🔗 Wikidata in Gateway Service and more](https://github.com/Arquisoft/wichat_es2a/pull/96)
+- [🔗 Fix docker and added file to run application](https://github.com/Arquisoft/wichat_es2a/pull/102)
+- [🔗 Added first version of OpenAPI documentation](https://github.com/Arquisoft/wichat_es2a/pull/109)
+- [🔗 Modifications to wikidata and mandatory APIs made](https://github.com/Arquisoft/wichat_es2a/pull/117)
+- [🔗 Added log out e2e test](https://github.com/Arquisoft/wichat_es2a/pull/136)
+
+📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Report 3 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/112)
+
+
