@@ -230,7 +230,7 @@
 
 ***
 
-## 👤 Natalia Blnaco
+## 👤 Natalia Blanco
 ### 🚀 **Contributions**  
 * Design and development of game Front-End including next tasks:
 * Design and development of a game panel view consisting of questions, the image and the buttons with their possible answers
@@ -294,7 +294,7 @@
 
 ***
 
-## 👤 Natalia Blnaco
+## 👤 Natalia Blanco
 ### 🚀 **Contributions**  
 - Developed and styled multiple front-end pages, including Profile and Contact, with responsive design and user-friendly interfaces.
 - Enhanced authentication flows, including login/logout functionality, route protection, and form validation to improve user experience and security.
