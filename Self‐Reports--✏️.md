@@ -321,6 +321,37 @@
 
 ***
 
+## 👤 Marcos Llanos
+### 🚀 **Contributions** 
+- Design and implement countdown chronometer component to show available time per question in game.
+- Implement functionality in game with countdown chronometer to go next question when time finish.
+- Redesign and adapt Front-End game panel to show number of current question and include countdown chronometer.
+- Implement Front-End functionality to choose between different categories in the game (footballers, painters...)
+- Implement and test game categories with end-to-end tests.
+
+### ✅ **Completed Tasks**  
+📌 **Front-End**  
+- [🔗 Implement first version of countdown chronometer (only graphic)](https://github.com/Arquisoft/wichat_es2a/issues/92)
+- [🔗 Final version of countdown chronometer and game functionality](https://github.com/Arquisoft/wichat_es2a/issues/123)
+- [🔗 Redesign of game panel Front-End](https://github.com/Arquisoft/wichat_es2a/issues/123)
+- [🔗 Implement Front-End for choose different game categories](https://github.com/Arquisoft/wichat_es2a/issues/130)
+
+🧪 **Tests**
+- [🔗 Test e2e Game categories](https://github.com/Arquisoft/wichat_es2a/issues/131)
+
+### ✅ **Completed Pull Requests**  
+📝 **Implementation and review**  
+- [🔗 First version of countdown chronometer ](https://github.com/Arquisoft/wichat_es2a/pull/103)
+- [🔗 Final version of countdown chronometer, with funcionality ](https://github.com/Arquisoft/wichat_es2a/pull/124)
+- [🔗 Redesign game panel and integrate countdown chronometer ](https://github.com/Arquisoft/wichat_es2a/pull/124)
+- [🔗 Front-End of funcionality to choose different game categories ](https://github.com/Arquisoft/wichat_es2a/pull/132)
+- [🔗 E2E test for game categories ](https://github.com/Arquisoft/wichat_es2a/pull/132)
+
+### 📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Reports 3 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/114)
+
+***
+
 ## 👤 David Covián 
 ### 🚀 **Contributions**  
  * Improved queries in wikidata.
