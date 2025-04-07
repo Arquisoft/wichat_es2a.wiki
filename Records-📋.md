@@ -198,3 +198,27 @@ During the meeting, we made a series of decisions regarding the technologies we 
 * API connection
 * Test deployment
 * Implement e2e test
+
+# Record 10 ✅
+> Date: 07/04/2025
+
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Marcos Llanos
+* Hugo Prendes (Late)
+* Natalia Blanco (Late)
+
+## Tasks done last week
+* Configured build and deploy workflow
+* Created e2e tests for the webapp
+* Implement groups functionality
+* Improved friends frontend
+* Categories frontend
+* Added API for Wikidata
+
+## Tasks for this week
+* Test app and fix bugs
+* Finish friends functionality and internationalization
+* Start with new optional tasks
