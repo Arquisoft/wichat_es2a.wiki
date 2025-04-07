@@ -443,6 +443,7 @@
 - Fixed multiple major bugs across the application to ensure the proper functioning of the game.
 - Created and configured the remote server machine to provide a platform from which to deploy the game.
 - Created e2e test for the login form of the game.
+- Thoroughly tested the game and found 3 major bugs ([1](https://github.com/Arquisoft/wichat_es2a/issues/146), [2](https://github.com/Arquisoft/wichat_es2a/issues/147), [3](https://github.com/Arquisoft/wichat_es2a/issues/148)) to be fixed in the next sprint.
 
 ### ✅ **Completed Tasks**  
 - [🔗 Edit deployment workflows](https://github.com/Arquisoft/wichat_es2a/issues/145)
