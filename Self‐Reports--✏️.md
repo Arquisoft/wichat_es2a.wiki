@@ -412,4 +412,30 @@
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report 3 - Darío Cristóbal](https://github.com/Arquisoft/wichat_es2a/issues/113)
 
+## 👤 Hugo Prendes 
+### 🚀 **Contributions**  
+ * Implemented a basic Friends system which allows to search, add, remove and list users and friends, and to fast-check some of their stats.
+ * Implemented both backend and frontend for this system.
+ * Implemented backend for a more advanced and complete Friends system (using friend requests that can both be accepted or rejected).
+ * Tried to implement frontend for this second version of the feature but couldn't make it work yet.
+
+### 📌 **Completed Tasks**
+* [Implemented and expanded Friends backend](https://github.com/Arquisoft/wichat_es2a/issues/127)
+  * Add friends
+  * Remove friends
+  * List friends (also accessing their history)
+  * List users by partial results on username search
+* [Implemented Friends frontend](https://github.com/Arquisoft/wichat_es2a/issues/108)
+  * Friends page
+  * Friends list [(with friends stats)](https://github.com/Arquisoft/wichat_es2a/issues/128)
+  * Friends search [(with partial results)](https://github.com/Arquisoft/wichat_es2a/issues/129)
+* [Implemented advanced Friends backend (frontend pending for next weeks)](https://github.com/Arquisoft/wichat_es2a/issues/142)
+  * Send friend request
+  * Accept friend request
+  * Reject friend request
+  * List friend requests
+
+✅ Check the associated issue → [Self Report 3 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/116)
+
+
 
