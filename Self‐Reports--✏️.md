@@ -437,5 +437,23 @@
 
 ✅ Check the associated issue → [Self Report 3 - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/116)
 
+## 👤 Hugo Fernández
+### 🚀 **Contributions**  
+- Configured the Build and Deploy workflow and the docker compose to successfully deploy the game in our remote server.
+- Fixed multiple major bugs across the application to ensure the proper functioning of the game.
+- Created and configured the remote server machine to provide a platform from which to deploy the game.
+- Created e2e test for the login form of the game.
+
+### ✅ **Completed Tasks**  
+- [🔗 Edit deployment workflows](https://github.com/Arquisoft/wichat_es2a/issues/145)
+- [🔗 Test e2e Login](https://github.com/Arquisoft/wichat_es2a/issues/97)
+
+### ✅ **Completed Pull Requests**  
+📝 **Implementation and review**  
+- [🔗 Edit build and deploy workflow configuration](https://github.com/Arquisoft/wichat_es2a/pull/141)
+- [🔗 Add login e2e test ](https://github.com/Arquisoft/wichat_es2a/pull/144)
+### 📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Reports 3 - Hugo Fernandez](https://github.com/Arquisoft/wichat_es2a/issues/115)
+
 
 
