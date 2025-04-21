@@ -222,3 +222,30 @@ During the meeting, we made a series of decisions regarding the technologies we 
 * Test app and fix bugs
 * Finish friends functionality and internationalization
 * Start with new optional tasks
+
+# Record 11 ✅
+> Date: 21/04/2025
+
+## Attendees
+* David Covián
+* Darío Cristóbal
+* Hugo Fernández
+* Hugo Prendes
+* Natalia Blanco
+
+## Tasks done last week
+* Tests fixed
+* Bugs corrected
+* User avatar implementation
+* Extra username and password validations
+
+## Tasks for next weeks
+* Implement chat between friends
+* Implement chat global
+* Implement group chat
+* Implement friends history
+* Add feature to visualize friend's avatars
+* Internationalize LLM and implement categories in it
+* Implement feature to modify game params (countdown, questions number, ...)
+* Add new game mode
+* Implement avatar edition
