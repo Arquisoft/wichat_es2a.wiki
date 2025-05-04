@@ -504,13 +504,14 @@
 
 ## 👤 Marcos Llanos 
 ### 🚀 **Contributions**  
- * Improve testing of Wikidata, API service, Gateway service, and MathGame.
- * Load test with Artillery.
- * Update documentation (point 6).
- * Fixes in e2e tests.
- * Added new game mode (mathGame).
- * Added configuration section.
- * Improved part of the game summary design.
+ * Add a new component for game: a score panel to show dynamicly points, corrects and incorrects answers.
+ * Solve bug when click answer in last second.
+ * Configure points for each level.
+ * Add global ranking to show best result of all users.
+ * Implement tests for many components to improve coverage: score, configuration, results, countdown, contact, mathgame, usersgroups, friendlist, friendsearch, gamepanel, nav and avatareditor.
+ * Solve bug because game didn't save results.
+ * Refactoring code and remove duplications.
+ * Update documentation (points 1, 2, 3 and 4).
 
 ### 📌 **Completed Tasks**  
 - [🔗 Add more new categories to game options](https://github.com/Arquisoft/wichat_es2a/issues/151)
@@ -537,18 +538,28 @@
 - [🔗 Refactoring code](https://github.com/Arquisoft/wichat_es2a/issues/275)
 
 ### 🔄 **Completed Pull Requests**  
-- [🔗 Usability Test](https://github.com/Arquisoft/wichat_es2a/pull/281)
-- [🔗 Load test](https://github.com/Arquisoft/wichat_es2a/pull/259)
-- [🔗 Added new gateway tests](https://github.com/Arquisoft/wichat_es2a/pull/217)
-- [🔗 Added new wikidata tests](https://github.com/Arquisoft/wichat_es2a/pull/216)
-- [🔗 New mathgame tests](https://github.com/Arquisoft/wichat_es2a/pull/215)
-- [🔗 Added new API service tests](https://github.com/Arquisoft/wichat_es2a/pull/214)
-- [🔗 Fixed test e2e](https://github.com/Arquisoft/wichat_es2a/pull/198)
-- [🔗 Fixed wikidata test](https://github.com/Arquisoft/wichat_es2a/pull/194)
-- [🔗 Math Game](https://github.com/Arquisoft/wichat_es2a/pull/176)
-- [🔗 Game configuration](https://github.com/Arquisoft/wichat_es2a/pull/175)
-- [🔗 Added gifs in gameplay summary](https://github.com/Arquisoft/wichat_es2a/pull/172)
-- [🔗 Fixed test e2e and some bugs](https://github.com/Arquisoft/wichat_es2a/pull/169)
+- [🔗 Add new categories: scientists and spanish athlete](https://github.com/Arquisoft/wichat_es2a/pull/153)
+- [🔗 Fix bug when click answer in last second](https://github.com/Arquisoft/wichat_es2a/pull/155)
+- [🔗 Game levels](https://github.com/Arquisoft/wichat_es2a/pull/161)
+- [🔗 Create score component and implement puntuation functions for each level](https://github.com/Arquisoft/wichat_es2a/pull/190)
+- [🔗 Back end for new game info (level, category, points) and add this info to game results history view](https://github.com/Arquisoft/wichat_es2a/pull/193)
+- [🔗 Update documentation](https://github.com/Arquisoft/wichat_es2a/pull/222)
+- [🔗 Create game results ranking](https://github.com/Arquisoft/wichat_es2a/pull/226)
+- [🔗 Score tests](https://github.com/Arquisoft/wichat_es2a/pull/235)
+- [🔗 Add game configuration tests](https://github.com/Arquisoft/wichat_es2a/pull/238)
+- [🔗 Add game results ranking tests](https://github.com/Arquisoft/wichat_es2a/pull/240)
+- [🔗 Add test for Countdown](https://github.com/Arquisoft/wichat_es2a/pull/242)
+- [🔗 Contact tests](https://github.com/Arquisoft/wichat_es2a/pull/244)
+- [🔗 Add Math game tests](https://github.com/Arquisoft/wichat_es2a/pull/246)
+- [🔗 Create UserGroups tests](https://github.com/Arquisoft/wichat_es2a/pull/249)
+- [🔗 Add FriendList tests](https://github.com/Arquisoft/wichat_es2a/pull/251)
+- [🔗 Create FriendsSearch tests](https://github.com/Arquisoft/wichat_es2a/pull/254)
+- [🔗 Add more test for GamePanel](https://github.com/Arquisoft/wichat_es2a/pull/257)
+- [🔗 Add more tests for nav](https://github.com/Arquisoft/wichat_es2a/pull/263)
+- [🔗 Add tests for avatar editor](https://github.com/Arquisoft/wichat_es2a/pull/265)
+- [🔗 Solve bug for save games in database](https://github.com/Arquisoft/wichat_es2a/pull/274)
+- [🔗 Refactoring and remove duplicate lines](https://github.com/Arquisoft/wichat_es2a/pull/276)
+- [🔗 Add mathGame service to documentation](https://github.com/Arquisoft/wichat_es2a/pull/296)
 
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report 4 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/302)
