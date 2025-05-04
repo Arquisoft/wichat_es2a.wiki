@@ -562,4 +562,4 @@
 - [🔗 Add mathGame service to documentation](https://github.com/Arquisoft/wichat_es2a/pull/296)
 
 📌 **For a detailed breakdown, check the associated issue:**  
-👉 [Self Report 4 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/302)
+👉 [Self Report 4 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/297)
