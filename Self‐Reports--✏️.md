@@ -457,4 +457,47 @@
 👉 [Self Reports 3 - Hugo Fernandez](https://github.com/Arquisoft/wichat_es2a/issues/115)
 
 
+***
+# 📝 Self-Reports 4
 
+## 👤 David Covián 
+### 🚀 **Contributions**  
+ * Improve testing of Wikidata, API service, Gateway service, and MathGame.
+ * Load test with Artillery.
+ * Update documentation (point 6).
+ * Fixes in e2e tests.
+ * Added new game mode (mathGame).
+ * Added configuration section.
+ * Improved part of the game summary design.
+
+### 📌 **Completed Tasks**  
+- [🔗 Do load test](https://github.com/Arquisoft/wichat_es2a/issues/260)
+- [🔗 Update documentation (1-6)](https://github.com/Arquisoft/wichat_es2a/issues/227)
+- [🔗 Make wikidata tests](https://github.com/Arquisoft/wichat_es2a/issues/213)
+- [🔗 Make MathGame tests](https://github.com/Arquisoft/wichat_es2a/issues/208)
+- [🔗 Make gatewayservice tests](https://github.com/Arquisoft/wichat_es2a/issues/206)
+- [🔗 Make apiservice tests](https://github.com/Arquisoft/wichat_es2a/issues/205)
+- [🔗 Fix test e2e (register and game play)](https://github.com/Arquisoft/wichat_es2a/issues/195)
+- [🔗 Add new game mode](https://github.com/Arquisoft/wichat_es2a/issues/177)
+- [🔗 Add game configuration](https://github.com/Arquisoft/wichat_es2a/issues/174)
+- [🔗 Test e2e Customize Avatar](https://github.com/Arquisoft/wichat_es2a/issues/168)
+- [🔗 Fix Test e2e Game Category](https://github.com/Arquisoft/wichat_es2a/issues/167)
+- [🔗 Fix Test e2e Game Play](https://github.com/Arquisoft/wichat_es2a/issues/166)
+- [🔗 Fix Test e2e Register Form](https://github.com/Arquisoft/wichat_es2a/issues/165)
+
+### 🔄 **Completed Pull Requests**  
+- [🔗 Usability Test](https://github.com/Arquisoft/wichat_es2a/pull/281)
+- [🔗 Load test](https://github.com/Arquisoft/wichat_es2a/pull/259)
+- [🔗 Added new gateway tests](https://github.com/Arquisoft/wichat_es2a/pull/217)
+- [🔗 Added new wikidata tests](https://github.com/Arquisoft/wichat_es2a/pull/216)
+- [🔗 New mathgame tests](https://github.com/Arquisoft/wichat_es2a/pull/215)
+- [🔗 Added new API service tests](https://github.com/Arquisoft/wichat_es2a/pull/214)
+- [🔗 Fixed test e2e](https://github.com/Arquisoft/wichat_es2a/pull/198)
+- [🔗 Fixed wikidata test](https://github.com/Arquisoft/wichat_es2a/pull/194)
+- [🔗 Math Game](https://github.com/Arquisoft/wichat_es2a/pull/176)
+- [🔗 Game configuration](https://github.com/Arquisoft/wichat_es2a/pull/175)
+- [🔗 Added gifs in gameplay summary](https://github.com/Arquisoft/wichat_es2a/pull/172)
+- [🔗 Fixed test e2e and some bugs](https://github.com/Arquisoft/wichat_es2a/pull/169)
+
+📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Report 4 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/302)
