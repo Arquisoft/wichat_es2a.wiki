@@ -501,3 +501,48 @@
 
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report 4 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/302)
+
+## 👤 Marcos Llanos 
+### 🚀 **Contributions**  
+ * Improve testing of Wikidata, API service, Gateway service, and MathGame.
+ * Load test with Artillery.
+ * Update documentation (point 6).
+ * Fixes in e2e tests.
+ * Added new game mode (mathGame).
+ * Added configuration section.
+ * Improved part of the game summary design.
+
+### 📌 **Completed Tasks**  
+- [🔗 Add more new categories to game options](https://github.com/Arquisoft/wichat_es2a/issues/151)
+- [🔗 Bug when click the answer in last second](https://github.com/Arquisoft/wichat_es2a/issues/154)
+- [🔗 Add different point for each level (Front end)](https://github.com/Arquisoft/wichat_es2a/issues/162)
+- [🔗 Create score component to show dynamic game state (points, correct and incorrect answers and more)](https://github.com/Arquisoft/wichat_es2a/issues/189)
+- [🔗 Implementation of back end for game points and other statistics](https://github.com/Arquisoft/wichat_es2a/issues/191)
+- [🔗 Add new info of game (points, questions answered, category, level, etc) to game history panel](https://github.com/Arquisoft/wichat_es2a/issues/192)
+- [🔗 Create game ranking of all users](https://github.com/Arquisoft/wichat_es2a/issues/225)
+- [🔗 Update documentation (1-6)](https://github.com/Arquisoft/wichat_es2a/issues/227)
+- [🔗 Make Score tests](https://github.com/Arquisoft/wichat_es2a/issues/234)
+- [🔗 Make game configuration tests](https://github.com/Arquisoft/wichat_es2a/issues/236)
+- [🔗 Make game results ranking tests](https://github.com/Arquisoft/wichat_es2a/issues/239)
+- [🔗 Make Countdown tests](https://github.com/Arquisoft/wichat_es2a/issues/241)
+- [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
+- [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
+- [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
+- [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
+
+### 🔄 **Completed Pull Requests**  
+- [🔗 Usability Test](https://github.com/Arquisoft/wichat_es2a/pull/281)
+- [🔗 Load test](https://github.com/Arquisoft/wichat_es2a/pull/259)
+- [🔗 Added new gateway tests](https://github.com/Arquisoft/wichat_es2a/pull/217)
+- [🔗 Added new wikidata tests](https://github.com/Arquisoft/wichat_es2a/pull/216)
+- [🔗 New mathgame tests](https://github.com/Arquisoft/wichat_es2a/pull/215)
+- [🔗 Added new API service tests](https://github.com/Arquisoft/wichat_es2a/pull/214)
+- [🔗 Fixed test e2e](https://github.com/Arquisoft/wichat_es2a/pull/198)
+- [🔗 Fixed wikidata test](https://github.com/Arquisoft/wichat_es2a/pull/194)
+- [🔗 Math Game](https://github.com/Arquisoft/wichat_es2a/pull/176)
+- [🔗 Game configuration](https://github.com/Arquisoft/wichat_es2a/pull/175)
+- [🔗 Added gifs in gameplay summary](https://github.com/Arquisoft/wichat_es2a/pull/172)
+- [🔗 Fixed test e2e and some bugs](https://github.com/Arquisoft/wichat_es2a/pull/169)
+
+📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Report 4 - David Covián](https://github.com/Arquisoft/wichat_es2a/issues/302)
