@@ -526,9 +526,15 @@
 - [🔗 Make game results ranking tests](https://github.com/Arquisoft/wichat_es2a/issues/239)
 - [🔗 Make Countdown tests](https://github.com/Arquisoft/wichat_es2a/issues/241)
 - [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
-- [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
-- [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
-- [🔗 Make contact panel tests](https://github.com/Arquisoft/wichat_es2a/issues/243)
+- [🔗 Make MathGame tests](https://github.com/Arquisoft/wichat_es2a/issues/245)
+- [🔗 Make UserGroups tests](https://github.com/Arquisoft/wichat_es2a/issues/247)
+- [🔗 Make FriendList tests](https://github.com/Arquisoft/wichat_es2a/issues/250)
+- [🔗 Make FriendsSearch tests](https://github.com/Arquisoft/wichat_es2a/issues/253)
+- [🔗 Add more tests for GamePanel](https://github.com/Arquisoft/wichat_es2a/issues/256)
+- [🔗 Add more tests for Nav](https://github.com/Arquisoft/wichat_es2a/issues/262)
+- [🔗 Add more tests for AvatarEditor](https://github.com/Arquisoft/wichat_es2a/issues/264)
+- [🔗 Solve error: game doesn't save game results](https://github.com/Arquisoft/wichat_es2a/issues/273)
+- [🔗 Refactoring code](https://github.com/Arquisoft/wichat_es2a/issues/275)
 
 ### 🔄 **Completed Pull Requests**  
 - [🔗 Usability Test](https://github.com/Arquisoft/wichat_es2a/pull/281)
