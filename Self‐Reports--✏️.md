@@ -563,3 +563,32 @@
 
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report 4 - Marcos Llanos](https://github.com/Arquisoft/wichat_es2a/issues/297)
+
+## 👤 Natalia Blanco Agudín 
+### 🚀 **Contributions**  
+ * Add a new components for signup: Avatar Customization usign DiceBear and stored in database, show/Hide Password Toggle using an eye icon for better usability.
+ * Added gifs in gameplay summary.
+ * Add EditProfile page with avatar customization and username validation
+ * Fix errors of dependencies and routes
+ * Implement tests for many components to improve coverage: Login, Home, ChatPanel, EditProfile, ChatGlobal
+ * Solve bug in wikidataservice because game didn't work.
+ * Deploy documentation.
+ * Update documentation (points 5).
+
+### 📌 **Completed Tasks**  
+- [🔗 Add Avatar Customization UI with Live Preview](https://github.com/Arquisoft/wichat_es2a/issues/164)
+- [🔗 Improve design of gameplay summary](https://github.com/Arquisoft/wichat_es2a/issues/171)
+- [🔗 Make webapp tests](https://github.com/Arquisoft/wichat_es2a/issues/212)
+
+### 🔄 **Completed Pull Requests**  
+- [🔗 Enhance User Registration: Avatar Customization, Validation, and UX Improvements](https://github.com/Arquisoft/wichat_es2a/pull/163)
+- [🔗 Added gifs in gameplay summary](https://github.com/Arquisoft/wichat_es2a/pull/172)
+- [🔗 Add EditProfile page with avatar customization and username validation](https://github.com/Arquisoft/wichat_es2a/pull/173)
+- [🔗 Fix errors of dependencies routes](https://github.com/Arquisoft/wichat_es2a/pull/176)
+- [🔗 Add tests for Login and mock useNavigate in Home tests](https://github.com/Arquisoft/wichat_es2a/pull/221)
+- [🔗 Add unit tests for ChatPanel and EditProfile components to improve coverage](https://github.com/Arquisoft/wichat_es2a/pull/231)
+- [🔗 Add AvatarEditor Test](https://github.com/Arquisoft/wichat_es2a/pull/261)
+- [🔗 Add ChatGlobal tests](https://github.com/Arquisoft/wichat_es2a/pull/267)
+
+📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Report - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/299)
