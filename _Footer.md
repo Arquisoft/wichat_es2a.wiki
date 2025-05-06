@@ -2,6 +2,8 @@
 ### [External Records 📋](https://github.com/Arquisoft/wichat_es2a/wiki/External-Records-%F0%9F%93%8B)
 * [External Record 1: 05/03/2025](https://github.com/Arquisoft/wichat_es2a/wiki/External-Records-%F0%9F%93%8B#external-record-1-)
 
+### [Fix Issues](https://github.com/Arquisoft/wichat_es2a/wiki/Fix-Issues-Identified)
+
 ### [Records 📋](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B)
 * [Record 1: 03/02/2025](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-1-)
 * [Record 2: 10/02/2025](https://github.com/Arquisoft/wichat_es2a/wiki/Records-%F0%9F%93%8B#record-2-)
