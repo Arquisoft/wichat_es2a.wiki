@@ -8,7 +8,7 @@ Following the recent application presentation, several issues and improvement po
 
 These changes are part of the post-review refinement cycle and should be tested accordingly.
 
-### 🚀  Pull Request:
+### 🚀  Pull Request
 - [🔗 Fixes After Review](https://github.com/Arquisoft/wichat_es2a/pull/303)
 - [🔗 Add test for App](https://github.com/Arquisoft/wichat_es2a/pull/306)
 - [🔗 Security problems fixed](https://github.com/Arquisoft/wichat_es2a/pull/305)
