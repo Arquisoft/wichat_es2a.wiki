@@ -592,3 +592,39 @@
 
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report - Natalia Blanco](https://github.com/Arquisoft/wichat_es2a/issues/299)
+
+## 👤 Hugo Prendes Menéndez 
+### 🚀 **Contributions**  
+ * Monitoring and Profiling
+ * Global chat implementation (backend + frontend)
+ * Private chats implementation (backend + frontend)
+ * Friends history implementation (frontend)
+ * Friends avatars implementation (frontend)
+ * User Service testing
+ * Friends frontend component testing
+ * Documentation update (section 9)
+ * Bugs and duplicated code fixed
+
+### 📌 **Completed Tasks**  
+- [🔗 Monitoring and Profiling](https://github.com/Arquisoft/wichat_es2a/issues/277)
+- [🔗 Global chat implementation](https://github.com/Arquisoft/wichat_es2a/issues/180)
+- [🔗 Private chats implementation](https://github.com/Arquisoft/wichat_es2a/issues/196)
+- [🔗 Friends history implementation](https://github.com/Arquisoft/wichat_es2a/issues/199)
+- [🔗 Friends avatars implementation](https://github.com/Arquisoft/wichat_es2a/issues/182)
+- [🔗 User Service testing](https://github.com/Arquisoft/wichat_es2a/issues/209)
+- [🔗 Friends frontend component testing](https://github.com/Arquisoft/wichat_es2a/issues/313)
+- [🔗 Documentation update](https://github.com/Arquisoft/wichat_es2a/issues/270)
+- [🔗 Bugged dates fixed](https://github.com/Arquisoft/wichat_es2a/issues/200)
+
+### 🔄 **Completed Pull Requests**  
+- [🔗 Monitoring and Profiling](https://github.com/Arquisoft/wichat_es2a/pull/295)
+- [🔗 Global chat implementation](https://github.com/Arquisoft/wichat_es2a/pull/181)
+- [🔗 Private chats implementation](https://github.com/Arquisoft/wichat_es2a/pull/197)
+- [🔗 Friends history implementation + bugged dates fixed](https://github.com/Arquisoft/wichat_es2a/pull/201)
+- [🔗 Friends avatars implementation](https://github.com/Arquisoft/wichat_es2a/pull/183)
+- [🔗 User Service testing](https://github.com/Arquisoft/wichat_es2a/pull/252)
+- [🔗 Friends frontend component testing](https://github.com/Arquisoft/wichat_es2a/pull/315)
+- [🔗 Documentation update](https://github.com/Arquisoft/wichat_es2a/pull/271)
+
+📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Report - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/301)
