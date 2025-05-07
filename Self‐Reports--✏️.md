@@ -628,3 +628,26 @@
 
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report - Hugo Prendes](https://github.com/Arquisoft/wichat_es2a/issues/301)
+
+## 👤 Hugo Fernández Rodríguez 
+### 🚀 **Contributions**  
+ * Added LLM suport to all categories
+ * Added LLM internationalization
+ * Added alternative app deployment on Kubernetes
+ * Updated technical debt documentation
+ * Added LLM testing
+ * Bug fixing
+
+### 📌 **Completed Tasks**  
+- [🔗 LLM Tests](https://github.com/Arquisoft/wichat_es2a/issues/207)
+- [🔗 Edit deployment workflows](https://github.com/Arquisoft/wichat_es2a/issues/145)
+- [🔗 Add support to any category to the LLM](https://github.com/Arquisoft/wichat_es2a/issues/143)
+
+### 🔄 **Completed Pull Requests**  
+- [🔗 LLM internationalization and multiple category support](https://github.com/Arquisoft/wichat_es2a/pull/204)
+- [🔗 LLM tests](https://github.com/Arquisoft/wichat_es2a/pull/272)
+- [🔗 Updated technical debt documentation](https://github.com/Arquisoft/wichat_es2a/pull/291)
+- [🔗 Deployment fix and bugfixes](https://github.com/Arquisoft/wichat_es2a/pull/309)
+- [🔗 Final changes](https://github.com/Arquisoft/wichat_es2a/pull/321)
+📌 **For a detailed breakdown, check the associated issue:**  
+👉 [Self Report - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/300)
