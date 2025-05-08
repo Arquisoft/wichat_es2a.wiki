@@ -649,5 +649,6 @@
 - [🔗 Updated technical debt documentation](https://github.com/Arquisoft/wichat_es2a/pull/291)
 - [🔗 Deployment fix and bugfixes](https://github.com/Arquisoft/wichat_es2a/pull/309)
 - [🔗 Final changes](https://github.com/Arquisoft/wichat_es2a/pull/321)
+
 📌 **For a detailed breakdown, check the associated issue:**  
 👉 [Self Report - Hugo Fernández](https://github.com/Arquisoft/wichat_es2a/issues/300)
